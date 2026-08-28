@@ -1,0 +1,204 @@
+/* =======================
+   GIAO DIỆN ADMIN PANEL
+   ======================= */
+
+/* Reset và cấu trúc chung */
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f8f9fa;
+}
+
+.d-flex {
+    min-height: 100vh;
+}
+
+/* =======================
+   SIDEBAR
+   ======================= */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 245px;
+    height: 100vh;
+    background: linear-gradient(180deg, #212529, #343a40);
+    color: #fff;
+    padding: 25px 15px;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar h4 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #495057;
+    padding-bottom: 10px;
+}
+
+.sidebar .nav-link {
+    color: #adb5bd;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    transition: all 0.3s ease;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: #495057;
+    color: #fff;
+}
+
+/* =======================
+   CONTENT AREA
+   ======================= */
+.content-area {
+    margin-left: 245px;
+    padding: 30px;
+    width: calc(100% - 245px);
+    background-color: #f8f9fa;
+}
+
+/* Tiêu đề và form tìm kiếm */
+.content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.content-header h3 {
+    font-weight: 700;
+    color: #212529;
+    margin: 0;
+}
+
+.content-header form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.content-header input.form-control {
+    width: 230px;
+}
+
+.content-header button {
+    white-space: nowrap;
+}
+
+/* =======================
+   BẢNG DỮ LIỆU
+   ======================= */
+.table {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table th {
+    background-color: #212529 !important;
+    color: #fff;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Hiệu ứng hover */
+.table-hover tbody tr:hover {
+    background-color: #f1f3f5;
+}
+
+/* =======================
+   ẢNH SẢN PHẨM
+   ======================= */
+table img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #dee2e6;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+table img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* =======================
+   NÚT THAO TÁC
+   ======================= */
+td a.btn {
+    margin: 0 4px;
+}
+
+.btn-sm {
+    padding: 4px 10px !important;
+    font-size: 0.85rem !important;
+}
+
+/* Các màu nút */
+.btn-warning {
+    background-color: #ffc107;
+    border: none;
+    color: #212529;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border: none;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border: none;
+}
+
+/* Hiệu ứng hover nhẹ cho nút */
+.btn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+    transition: 0.2s;
+}
+
+/* =======================
+   RESPONSIVE
+   ======================= */
+@media (max-width: 768px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .content-area {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .content-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .content-header form {
+        width: 100%;
+    }
+
+    .content-header input.form-control {
+        width: 100%;
+    }
+}

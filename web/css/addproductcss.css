@@ -1,0 +1,90 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Oct 9, 2025, 2:59:09 PM
+    Author     : Admin
+*/
+
+body {
+            background-color: #f8f9fa;
+            margin: 0;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 245px;
+            height: 100vh;
+            background: linear-gradient(180deg, #212529, #343a40);
+            color: #fff;
+            padding: 25px 15px;
+        }
+
+        .sidebar h4 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            border-bottom: 2px solid #495057;
+            padding-bottom: 10px;
+        }
+
+        .sidebar .nav-link {
+            color: #adb5bd;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            transition: 0.3s;
+            padding: 10px 15px;
+        }
+
+        .sidebar .nav-link:hover,
+        .sidebar .nav-link.active {
+            background-color: #495057;
+            color: #fff;
+        }
+
+        /* Main content */
+        .main-content {
+            margin-left: 245px;
+            padding: 40px;
+            width: calc(100% - 245px);
+        }
+
+        .form-wrapper {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #666;
+        }
+
+        /* Ảnh xem trước */
+        .preview-container {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        #previewImage {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border: 2px solid #ccc;
+            border-radius: 10px;
+            display: none;
+            transition: 0.3s;
+        }
+
+        #previewImage.show {
+            display: inline-block;
+        }

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="1">
+        <file>
+            <url>web/Historypurchase.jsp</url>
+            <bookmark id="1">
+                <name/>
+                <line>52</line>
+                <key/>
+            </bookmark>
+        </file>
+    </editor-bookmarks>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/WEB_QLBanHangMayTinh/src/java/Controllers/Cartservlet.java</file>
+            <file>file:/D:/WEB_QLBanHangMayTinh/src/java/Models/ConnectionDB.java</file>
+            <file>file:/D:/WEB_QLBanHangMayTinh/src/java/Controllers/Paymentservlet.java</file>
+            <file>file:/D:/WEB_QLBanHangMayTinh/web/Admin.jsp</file>
+            <file>file:/D:/WEB_QLBanHangMayTinh/src/java/Controllers/Updateuserservlet.java</file>
+            <file>file:/D:/WEB_QLBanHangMayTinh/src/java/Controllers/Ordersservlet.java</file>
+            <file>file:/D:/WEB_QLBanHangMayTinh/src/java/Controllers/Trangchuservlet.java</file>
+            <file>file:/D:/WEB_QLBanHangMayTinh/src/java/Controllers/Cancelorderservlet.java</file>
+            <file>file:/D:/WEB_QLBanHangMayTinh/web/index.jsp</file>
+            <file>file:/D:/WEB_QLBanHangMayTinh/src/java/Models/ProductsDAO.java</file>
+            <file>file:/D:/WEB_QLBanHangMayTinh/src/java/Controllers/Loginservlet.java</file>
+            <file>file:/D:/WEB_QLBanHangMayTinh/web/css/cssstyle.css</file>
+            <file>file:/D:/WEB_QLBanHangMayTinh/src/java/Models/OrderdetailsDAO.java</file>
+            <file>file:/D:/WEB_QLBanHangMayTinh/web/Cart.jsp</file>
+            <file>file:/D:/WEB_QLBanHangMayTinh/src/java/Models/OrdersDAO.java</file>
+        </group>
+    </open-files>
+</project-private>
